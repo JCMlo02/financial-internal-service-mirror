@@ -1,0 +1,21 @@
+# Build output
+dist/
+graphql/dist/
+
+# Node dependencies
+node_modules/
+*/node_modules/
+
+# Python virtualenvs
+venv/
+*/venv/
+
+# Environment files
+*/.env
+
+# Package manager lockfiles (adjust as needed)
+package-lock.json
+
+# Python caches
+__pycache__/
+*/__pycache__/

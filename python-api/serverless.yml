@@ -1,0 +1,16 @@
+service: python-api
+
+provider:
+  name: aws
+  runtime: python3.11
+
+plugins:
+  - serverless-offline
+
+functions:
+  api:
+    handler: handler.lambda_handler
+    events:
+      - http:
+          path: /{proxy+}
+          method: any

@@ -1,0 +1,19 @@
+extend type Query {
+  fetchTransactionsByAccountID(
+    input: FetchTransactionsByAccountIDInput
+  ): [Transaction!]!
+}
+
+input FetchTransactionsByAccountIDInput {
+  account_id: Int!
+}
+
+type Transaction {
+  id: Int!
+  account_id: Int!
+  amount: Float!
+  type: TransactionType
+  description: String
+  category: Int
+  timestamp: String!
+}

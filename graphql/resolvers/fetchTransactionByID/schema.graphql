@@ -1,0 +1,22 @@
+extend type Query {
+  fetchTransactionByID(input: FetchTransactionByIDInput): Transaction!
+}
+
+type Transaction {
+  id: Int!
+  account_id: Int!
+  amount: Float!
+  type: TransactionType
+  description: String
+  category: Int
+  timestamp: String!
+}
+
+input FetchTransactionByIDInput {
+  transaction_id: Int!
+}
+
+enum TransactionType {
+  credit
+  debit
+}

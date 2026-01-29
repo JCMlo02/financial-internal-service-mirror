@@ -1,0 +1,13 @@
+extend type Mutation {
+  deleteTransaction(input: deleteTransactionInput): DeleteTransactionResponse!
+}
+
+input deleteTransactionInput {
+  transaction_id: Int!
+  user_id: Int!
+}
+
+type DeleteTransactionResponse {
+  transaction_id: Int
+  message: String!
+}

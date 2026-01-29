@@ -1,0 +1,21 @@
+extend type Query {
+  fetchAccountsByUserID(input: FetchAccountsByUserIDInput!): [Account!]!
+}
+
+type Account {
+  id: Int!
+  user_id: Int!
+  account_type: AccountTypes!
+  balance: Float!
+  created_at: String!
+}
+enum AccountTypes {
+  checking
+  savings
+  credit
+  investment
+}
+
+input FetchAccountsByUserIDInput {
+  user_id: Int!
+}

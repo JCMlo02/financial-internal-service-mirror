@@ -1,0 +1,16 @@
+{
+  "name": "python-api",
+  "version": "1.0.0",
+  "description": "This folder contains the Python Lambda function for business logic and mutations.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx serverless offline"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serverless": "^4.31.2",
+    "serverless-offline": "^14.4.0"
+  }
+}

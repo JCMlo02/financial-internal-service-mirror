@@ -1,0 +1,11 @@
+extend type Mutation {
+  createAccount(input: CreateAccountInput): CreateAccountResponse!
+}
+input CreateAccountInput {
+  user_id: Int!
+  type: AccountTypes!
+}
+type CreateAccountResponse {
+  account_id: Int
+  message: String!
+}

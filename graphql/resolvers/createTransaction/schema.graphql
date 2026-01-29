@@ -1,0 +1,17 @@
+extend type Mutation {
+  createTransaction(input: CreateTransactionInput!): Transaction!
+}
+
+type Transaction {
+  transaction_id: Int!
+  message: String!
+}
+
+input CreateTransactionInput {
+  user_id: Int!
+  account_id: Int!
+  amount: Float!
+  type: String!
+  category_id: Int
+  description: String
+}

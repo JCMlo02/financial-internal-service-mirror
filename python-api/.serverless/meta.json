@@ -1,0 +1,72 @@
+{
+  "/Users/user/Documents/MySQL+PythonAPI+NodeGraphQL/portfolio-backend/python-api/serverless.yml": {
+    "versionFramework": "4.31.2",
+    "servicePath": "/Users/user/Documents/MySQL+PythonAPI+NodeGraphQL/portfolio-backend/python-api/serverless.yml",
+    "serviceConfigFileName": "serverless.yml",
+    "service": {
+      "service": "python-api",
+      "provider": {
+        "name": "aws",
+        "runtime": "python3.11",
+        "stage": "dev",
+        "region": "us-east-1",
+        "versionFunctions": true
+      },
+      "plugins": [
+        "serverless-offline"
+      ],
+      "functions": {
+        "api": {
+          "handler": "handler.lambda_handler",
+          "events": [
+            {
+              "http": {
+                "path": "/{proxy+}",
+                "method": "any"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "provider": {
+      "name": "aws",
+      "runtime": "python3.11",
+      "stage": "dev",
+      "region": "us-east-1",
+      "versionFunctions": true
+    },
+    "dashboard": {
+      "isEnabledForService": false,
+      "requiredAuthentication": false,
+      "orgFeaturesInUse": null,
+      "orgObservabilityIntegrations": null,
+      "serviceAppId": null,
+      "serviceProvider": null,
+      "instanceParameters": null
+    },
+    "error": {
+      "message": "Unrecognized option \"port\". Run \"serverless offline --help\" for a list of all available options.",
+      "stack": "ServerlessError2: Unrecognized option \"port\". Run \"serverless offline --help\" for a list of all available options.\n    at ensure_supported_command_default (file:///Users/user/.serverless/releases/4.31.2/package/dist/sf-core.js:1934:2607)\n    at runFramework (file:///Users/user/.serverless/releases/4.31.2/package/dist/sf-core.js:1957:1643)\n    at async TraditionalRunner.run (file:///Users/user/.serverless/releases/4.31.2/package/dist/sf-core.js:1953:28245)\n    at async route (file:///Users/user/.serverless/releases/4.31.2/package/dist/sf-core.js:2167:2848)\n    at async Object.run (file:///Users/user/.serverless/releases/4.31.2/package/dist/sf-core.js:2168:3893)\n    at async run2 (file:///Users/user/.serverless/releases/4.31.2/package/dist/sf-core.js:2168:5047)",
+      "code": "UNSUPPORTED_CLI_OPTIONS"
+    },
+    "serviceRawFile": "service: python-api\n\nprovider:\n  name: aws\n  runtime: python3.11\n\nplugins:\n  - serverless-offline\n\nfunctions:\n  api:\n    handler: handler.lambda_handler\n    events:\n      - http:\n          path: /{proxy+}\n          method: any\n",
+    "command": [
+      "offline"
+    ],
+    "options": {
+      "stage": "dev",
+      "port": "3000"
+    },
+    "orgId": "daa652db-23a2-4573-8959-02cb04e95184",
+    "orgName": "practice4dev",
+    "userId": "7yCS76FBxXpBPMlcx7",
+    "userName": "practice4dev",
+    "serviceProviderAwsAccountId": "788228759732",
+    "serviceProviderAwsCfStackId": null,
+    "serviceProviderAwsCfStackCreated": null,
+    "serviceProviderAwsCfStackUpdated": null,
+    "serviceProviderAwsCfStackStatus": null,
+    "serviceProviderAwsCfStackOutputs": null
+  }
+}

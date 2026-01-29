@@ -1,0 +1,15 @@
+extend type Mutation {
+  updateUser(input: UpdateUserInput): UpdateUserResponse!
+}
+
+input UpdateUserInput {
+  user_id: Int!
+  name: String
+  email: String
+  password: String
+}
+
+type UpdateUserResponse {
+  user_id: Int
+  message: String!
+}

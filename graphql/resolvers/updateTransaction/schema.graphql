@@ -1,0 +1,16 @@
+extend type Mutation {
+  updateTransaction(input: updateTransactionInput): UpdateTransactionResponse!
+}
+input updateTransactionInput {
+  transaction_id: Int!
+  user_id: Int!
+  amount: Float
+  date: String
+  description: String
+  category: String
+}
+
+type UpdateTransactionResponse {
+  transaction_id: Int
+  message: String!
+}

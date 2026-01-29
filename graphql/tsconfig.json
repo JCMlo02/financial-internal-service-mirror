@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": ".",
+    "module": "commonjs",
+    "target": "es2022",
+    "strict": true,
+    "esModuleInterop": true,
+    "noImplicitAny": false,
+    "skipLibCheck": true,
+    "lib": ["es2023", "dom", "dom.iterable", "esnext.asynciterable"],
+    "types": ["node", "@types/aws-lambda"]
+  },
+  "include": ["**/*.ts"]
+}

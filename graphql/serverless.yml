@@ -1,0 +1,21 @@
+service: serverless-graphql
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+
+plugins:
+  - serverless-offline
+  - serverless-dotenv-plugin
+custom:
+  serverless-offline:
+    httpPort: 4000
+    lambdaPort: 4002
+
+functions:
+  graphql:
+    handler: dist/handler.handler
+    events:
+      - http:
+          path: graphql
+          method: any

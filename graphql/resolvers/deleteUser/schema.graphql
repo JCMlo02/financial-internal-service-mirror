@@ -1,0 +1,12 @@
+extend type Mutation {
+  deleteUser(input: DeleteUserInput): DeleteUserResponse!
+}
+
+input DeleteUserInput {
+  user_id: Int!
+}
+
+type DeleteUserResponse {
+  user_id: Int
+  message: String!
+}

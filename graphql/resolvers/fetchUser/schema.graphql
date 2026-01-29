@@ -1,0 +1,14 @@
+extend type Query {
+  fetchUser(input: FetchUserInput): User!
+}
+
+type User {
+  id: Int!
+  name: String!
+  email: String!
+}
+
+input FetchUserInput {
+  id: Int
+  email: String
+}

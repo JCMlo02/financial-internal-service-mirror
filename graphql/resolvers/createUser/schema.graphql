@@ -1,0 +1,14 @@
+extend type Mutation {
+  createUser(input: CreateUserInput): CreateUserResponse!
+}
+
+input CreateUserInput {
+  name: String!
+  email: String!
+  password: String!
+}
+
+type CreateUserResponse {
+  user_id: Int
+  message: String!
+}
